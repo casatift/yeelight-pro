@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.4 - 2026-12-11
+
+- Remove the default 660-second idle read timeout in `ProGateway` to match
+  upstream `hasscc/yeelight-pro`, preventing forced disconnect/reconnect cycles
+  and brief `unavailable` flaps every ~11 minutes on gateways that do not emit
+  periodic idle snapshots.
+
 ## 0.1.3 - 2026-12-03
 
 - Return `True` from `async_remove_config_entry_device` so Home Assistant
